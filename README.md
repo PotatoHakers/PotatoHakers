@@ -46,9 +46,6 @@ Developer · Tech Enthusiast · Creative Mind
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/PotatoHakers/GitHubTrophies/master/dist/trophy-intro.gif" width="112">
-</p>
-<p align="center">
   <img src="https://raw.githubusercontent.com/PotatoHakers/GitHubTrophies/master/dist/trophies.svg" width="900">
 </p>
 
