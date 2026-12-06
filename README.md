@@ -37,13 +37,6 @@ Developer · Tech Enthusiast · Creative Mind
 </p>
 
 ## 🏆 GitHub Trophies
-<p align="center">
-  <img
-    src="https://raw.githubusercontent.com/PotatoHakers/PotatoHakers/main/profile/trophy.svg?v=53b7cce3f523"
-    width="900"
-    alt="GitHub Trophies"
-  />
-</p>
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/PotatoHakers/GitHubTrophies/master/dist/trophies.svg" width="900">
