@@ -15,7 +15,7 @@ Developer · Tech Enthusiast · Creative Mind
 
 <p align="center">
   <img
-    src="./profile/stats.svg?v=a3a79175aa01"
+    src="./profile/stats.svg?v=cd17f0fe6235"
     width="900"
     alt="GitHub Stats"
   />
@@ -23,7 +23,7 @@ Developer · Tech Enthusiast · Creative Mind
 
 <p align="center">
   <img
-    src="./profile/top-langs.svg?v=5bb7f8eacf54"
+    src="./profile/top-langs.svg?v=09f7db453d29"
     width="900"
     alt="Most Used Languages"
   />
