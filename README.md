@@ -1,11 +1,5 @@
 # 💫 About Me:
 
-<a href="https://www.faceit.com/en/players/Irrefagable">
-  <img align="right" width="330"
-    src="https://raw.githubusercontent.com/PotatoHakers/Faceit-stats-widget/main/card.svg"
-    alt="FACEIT Stats" />
-</a>
-
 Developer · Tech Enthusiast · Creative Mind
 
 ⚙️ 1+ year of professional experience in IT operations and infrastructure.
