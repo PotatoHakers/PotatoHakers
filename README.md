@@ -15,7 +15,7 @@ Developer · Tech Enthusiast · Creative Mind
 
 <p align="center">
   <img
-    src="./profile/stats.svg?v=197087b43d7f"
+    src="./profile/stats.svg?v=1d398f176bf8"
     width="900"
     alt="GitHub Stats"
   />
